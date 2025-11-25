@@ -1,0 +1,157 @@
+.container {
+    width: 1280px;
+    height: 720px;
+    box-sizing: border-box;
+    border-color: transparent;
+    display: flex;
+    margin: auto;
+}
+
+.left_side {
+    width: 288px;
+    height: 100%;
+}
+
+.back_arrow {
+    width: 22px;
+    height: 20px;
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+.manager_case {
+    position: relative;
+    top: 70px;
+    left: 50px;
+}
+
+.manager {
+    width: 216px;
+    height: 216px;
+    border-radius: 100%;
+    border-width: 10px;
+    border-color: #E07B88;
+    border-style: solid;
+}
+
+.info_case {
+    position: relative;
+    top: 108px;
+    left: 76px;
+}
+
+.info {
+    font-size: 24px;
+    color: #000000;
+    font-weight: 400;
+    font-family: 'arial';
+    line-height: 40px;
+}
+
+.right_side {
+    width: 992px;
+    height: 100%;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.right_side_background {
+    width: 992px;
+    height: 992px;
+    background: #FFF2F3;
+    border-radius: 80% 0% 0% 0%;
+    position: relative;
+    display: flex;
+}
+
+.name_background {
+    width: 328px;
+    height: 130px;
+    position: absolute;
+    top: 32px;
+    right: 32px;
+}
+
+.name {
+    width: 328px;
+    height: 130px;
+    font-size: 72px;
+    color: #ffffff;
+    font-weight: 800;
+    margin: 0px;
+    position: absolute;
+    top: 32px;
+    right: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow:
+        -5px -5px 0 #D15364,
+         5px -5px 0 #D15364,
+        -5px  5px 0 #D15364,
+         5px  5px 0 #D15364,
+         0px -5px 0 #D15364,
+         0px  5px 0 #D15364,
+        -5px  0px 0 #D15364,
+         5px  0px 0 #D15364;
+}
+
+.act_section {
+    width: 636px;
+    position: absolute;
+    top: 208px;
+    left: 352px;
+    bottom: 0px;
+    display: flex;
+
+    overflow-y: auto;     /* 내부 스크롤 */
+    overflow-x: hidden;
+
+    /* 스크롤바 숨기기 */
+    scrollbar-width: none;      /* Firefox */
+    -ms-overflow-style: none;   /* IE, 구형 Edge */
+}
+
+/* 스크롤바 숨기기 */
+.act_section::-webkit-scrollbar {
+    display: none;              /* Chrome, Safari, 최신 Edge */
+}
+
+
+.act_case {
+    width: 208px;
+    height: 784px;
+    position: relative;
+    margin-right: 104px;
+}
+
+.act_1 {
+    color: #000000;
+    font-family: 'jua';
+    position: relative;
+    line-height: 40px;
+}
+
+.act_2 {
+    color: #000000;
+    font-family: 'jua';
+    line-height: 30px;
+    position: relative;
+    left: 32px;
+}
+
+.act_3 {
+    color: #000000;
+    font-family: 'jua';
+    line-height: 20px;
+    position: relative;
+    left: 64px;
+    margin: 18px 0px;
+}
+
+a {
+    text-decoration: none;
+    display: block;
+}
